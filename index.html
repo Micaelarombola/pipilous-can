@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pipilouscan, peluquería canina en Pablo Podestá. Baños, cortes, deslanado, limpieza de oídos y turnos por WhatsApp.">
+  <title>Pipilouscan | Peluquería canina</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <img src="assets/logo.png" alt="Logo de Pipilouscan">
+        <span>
+          <strong>Pipilouscan</strong>
+          <small>Peluquería canina</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#turnos" class="btn btn--small">
+          <i class="fa-regular fa-calendar-check"></i>
+          Reservar turno
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+      <span class="hero__paw hero__paw--one">
+        <i class="fa-solid fa-paw"></i>
+      </span>
+
+      <span class="hero__paw hero__paw--two">
+        <i class="fa-solid fa-paw"></i>
+      </span>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <img
+            class="hero__logo"
+            src="assets/logo.png"
+            alt="Pipilouscan peluquería canina"
+          >
+
+          <div class="neon">
+            <span>Volvimos</span>
+            <strong>a Pablo Podestá</strong>
+            <i class="fa-solid fa-paw"></i>
+          </div>
+
+          <p class="hero__description">
+            Baños, cortes y cuidados personalizados con
+            <strong>amor, paciencia y profesionalismo</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#turnos" class="btn">
+              <i class="fa-regular fa-calendar-check"></i>
+              Reservar turno
+            </a>
+
+            <a href="#trabajos" class="btn btn--outline">
+              <i class="fa-regular fa-images"></i>
+              Ver trabajos
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__image">
+            <img src="assets/1.png" alt="Perrito atendido en Pipilouscan">
+          </div>
+
+          <div class="care-badge">
+            <span>Atención con</span>
+            <strong>amor y paciencia</strong>
+            <small>y profesionalismo</small>
+            <i class="fa-solid fa-heart"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="container service-strip reveal">
+        <article>
+          <i class="fa-solid fa-bath"></i>
+          <span>Baño</span>
+        </article>
+
+        <article>
+          <i class="fa-solid fa-wind"></i>
+          <span>Baño y corte deslanado</span>
+        </article>
+
+        <article>
+          <i class="fa-solid fa-dog"></i>
+          <span>Baño y corte</span>
+        </article>
+
+        <article>
+          <i class="fa-solid fa-ear-listen"></i>
+          <span>Limpieza de oídos</span>
+        </article>
+
+        <article>
+          <i class="fa-solid fa-paw"></i>
+          <span>Corte higiénico</span>
+        </article>
+
+        <article>
+          <i class="fa-solid fa-scissors"></i>
+          <span>Cuidado especial</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Nuestros servicios</span>
+          <h2>
+            Todo lo que necesita para
+            <em>verse y sentirse bien</em>
+          </h2>
+          <p>
+            Elegí el servicio ideal para tu mascota. Ante cualquier duda,
+            te asesoramos directamente por WhatsApp.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-bath"></i>
+            </div>
+
+            <h3>Baño</h3>
+            <p>
+              Higiene completa con productos adecuados para el tipo de pelo y piel.
+            </p>
+
+            <ul>
+              <li>Baño completo</li>
+              <li>Secado profesional</li>
+              <li>Perfume y terminación</li>
+            </ul>
+
+            <button class="service-select" type="button" data-service="Baño">
+              Elegir servicio
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="service-card service-card--featured reveal">
+            <span class="service-card__tag">Más elegido</span>
+
+            <div class="service-card__icon">
+              <i class="fa-solid fa-scissors"></i>
+            </div>
+
+            <h3>Baño y corte</h3>
+            <p>
+              Servicio completo para renovar el estilo y mantener el pelo saludable.
+            </p>
+
+            <ul>
+              <li>Baño completo</li>
+              <li>Corte personalizado</li>
+              <li>Terminación prolija</li>
+            </ul>
+
+            <button class="service-select" type="button" data-service="Baño y corte">
+              Elegir servicio
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-wind"></i>
+            </div>
+
+            <h3>Baño y deslanado</h3>
+            <p>
+              Ideal para retirar pelo muerto y ayudar a controlar la caída excesiva.
+            </p>
+
+            <ul>
+              <li>Baño completo</li>
+              <li>Deslanado profesional</li>
+              <li>Cepillado profundo</li>
+            </ul>
+
+            <button
+              class="service-select"
+              type="button"
+              data-service="Baño y corte deslanado"
+            >
+              Elegir servicio
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-ear-listen"></i>
+            </div>
+
+            <h3>Limpieza de oídos</h3>
+            <p>
+              Limpieza externa cuidadosa para ayudar a mantener una buena higiene.
+            </p>
+
+            <ul>
+              <li>Control visual</li>
+              <li>Limpieza delicada</li>
+              <li>Atención responsable</li>
+            </ul>
+
+            <button
+              class="service-select"
+              type="button"
+              data-service="Limpieza de oídos"
+            >
+              Elegir servicio
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-paw"></i>
+            </div>
+
+            <h3>Corte higiénico</h3>
+            <p>
+              Corte en zonas específicas para mejorar la limpieza y comodidad.
+            </p>
+
+            <ul>
+              <li>Zona sanitaria</li>
+              <li>Patas y almohadillas</li>
+              <li>Terminación prolija</li>
+            </ul>
+
+            <button
+              class="service-select"
+              type="button"
+              data-service="Corte higiénico"
+            >
+              Elegir servicio
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <h3>Cuidado especial</h3>
+            <p>
+              Atención adaptada para mascotas mayores, nerviosas o sensibles.
+            </p>
+
+            <ul>
+              <li>Atención tranquila</li>
+              <li>Pausas necesarias</li>
+              <li>Muchísima paciencia</li>
+            </ul>
+
+            <button
+              class="service-select"
+              type="button"
+              data-service="Consulta por cuidado especial"
+            >
+              Consultar
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMENDADOR -->
+    <section class="section recommender">
+      <div class="container recommender__grid">
+        <div class="recommender__content reveal">
+          <span class="eyebrow eyebrow--light">
+            Recomendador Pipilouscan
+          </span>
+
+          <h2>
+            ¿No sabés qué servicio
+            <em>elegir?</em>
+          </h2>
+
+          <p>
+            Respondé tres preguntas y te recomendamos una opción para tu mascota.
+          </p>
+
+          <div class="recommender__message">
+            <i class="fa-solid fa-dog"></i>
+            <span>Encontramos el cuidado ideal para cada peludito.</span>
+          </div>
+        </div>
+
+        <div class="recommender__form reveal">
+          <label for="recommendSize">
+            Tamaño de la mascota
+          </label>
+
+          <select id="recommendSize">
+            <option value="">Seleccionar</option>
+            <option value="pequeno">Pequeño</option>
+            <option value="mediano">Mediano</option>
+            <option value="grande">Grande</option>
+          </select>
+
+          <label for="recommendHair">
+            Tipo de pelo
+          </label>
+
+          <select id="recommendHair">
+            <option value="">Seleccionar</option>
+            <option value="corto">Corto</option>
+            <option value="largo">Largo</option>
+            <option value="doble">Doble capa</option>
+            <option value="nudos">Con nudos</option>
+          </select>
+
+          <label for="recommendGoal">
+            ¿Qué necesita principalmente?
+          </label>
+
+          <select id="recommendGoal">
+            <option value="">Seleccionar</option>
+            <option value="higiene">Higiene general</option>
+            <option value="corte">Renovar el corte</option>
+            <option value="caida">Disminuir caída de pelo</option>
+            <option value="zonas">Higiene en zonas específicas</option>
+          </select>
+
+          <button class="btn btn--full" id="recommendButton" type="button">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Ver recomendación
+          </button>
+
+          <div
+            class="recommendation-result"
+            id="recommendationResult"
+            aria-live="polite"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section class="section works" id="trabajos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Nuestros trabajos</span>
+
+          <h2>
+            Cambios que se notan,
+            <em>cuidados que se sienten</em>
+          </h2>
+
+          <p>
+            Algunos de los peluditos que pasaron por Pipilouscan.
+          </p>
+        </div>
+
+        <div class="works__grid">
+          <button
+            class="work-card work-card--large reveal"
+            type="button"
+            data-image="assets/trabajo-1.jpg"
+          >
+            <img src="assets/renova.png" alt="Trabajo de baño y corte">
+
+            <span>
+              <small>Baño y corte</small>
+              Renovación completa
+            </span>
+          </button>
+
+          <button
+            class="work-card reveal"
+            type="button"
+            data-image="assets/trabajo-2.jpg"
+          >
+            <img src="assets/baño.png" alt="Trabajo de baño">
+
+            <span>
+              <small>Baño</small>
+              Limpio y perfumado
+            </span>
+          </button>
+
+          <button
+            class="work-card reveal"
+            type="button"
+            data-image="assets/trabajo-3.jpg"
+          >
+            <img src="assets/deslanado.png" alt="Trabajo de deslanado">
+
+            <span>
+              <small>Deslanado</small>
+              Menos pelo suelto
+            </span>
+          </button>
+
+          <button
+            class="work-card reveal"
+            type="button"
+            data-image="assets/trabajo-4.jpg"
+          >
+            <img src="assets/corte-perso.png" alt="Corte personalizado">
+
+            <span>
+              <small>Corte personalizado</small>
+              Un estilo especial
+            </span>
+          </button>
+
+          <button
+            class="work-card reveal"
+            type="button"
+            data-image="assets/trabajo-5.jpg"
+          >
+            <img src="assets/image (11).png" alt="Cuidado especial">
+
+            <span>
+              <small>Cuidado especial</small>
+              Paciencia y dedicación
+            </span>
+          </button>
+
+          <button
+            class="work-card work-card--wide reveal"
+            type="button"
+            data-image="assets/trabajo-6.jpg"
+          >
+            <img src="assets/2.png" alt="Mascota lista después del servicio">
+
+            <span>
+              <small>Resultado final</small>
+              Listo para volver a casa
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANTES Y DESPUÉS -->
+<section class="section before-after">
+  <div class="container before-after__grid">
+
+    <div class="before-after__content reveal">
+      <span class="eyebrow">Antes y después</span>
+
+      <h2>
+        Descubrí cada
+        <em>transformación</em>
+      </h2>
+
+      <p>
+        Utilizá las flechas para conocer algunos de nuestros trabajos
+        de antes y después.
+      </p>
+
+      <div class="before-after__labels">
+        <span>
+          <i class="fa-solid fa-images"></i>
+          Resultados reales
+        </span>
+      </div>
+    </div>
+
+    <div
+      class="before-after-slider reveal"
+      id="beforeAfterSlider"
+    >
+
+      <div class="before-after-slider__viewport">
+
+        <div
+          class="before-after-slider__track"
+          id="beforeAfterTrack"
+        >
+
+          <!-- FOTO 1 -->
+          <article class="before-after-slide active">
+            <img
+              src="assets/image (14).png"
+              alt="Antes y después de un trabajo de Pipilouscan"
+            >
+
+            <div class="before-after-slide__labels">
+              <span>Antes</span>
+              <span>Después</span>
+            </div>
+          </article>
+
+          <!-- FOTO 2 -->
+          <article class="before-after-slide">
+            <img
+              src="assets/image (15).png"
+              alt="Segundo antes y después de Pipilouscan"
+            >
+
+            <div class="before-after-slide__labels">
+              <span>Antes</span>
+              <span>Después</span>
+            </div>
+          </article>
+
+          <!-- FOTO 3 -->
+          <article class="before-after-slide">
+            <img
+              src="assets/image (16).png"
+              alt="Tercer antes y después de Pipilouscan"
+            >
+
+            <div class="before-after-slide__labels">
+              <span>Antes</span>
+              <span>Después</span>
+            </div>
+          </article>
+
+          
+
+            <div class="before-after-slide__labels">
+              <span>Antes</span>
+              <span>Después</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- FLECHA ANTERIOR -->
+      <button
+        class="before-after-slider__button before-after-slider__button--previous"
+        id="beforeAfterPrevious"
+        type="button"
+        aria-label="Ver imagen anterior"
+      >
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <!-- FLECHA SIGUIENTE -->
+      <button
+        class="before-after-slider__button before-after-slider__button--next"
+        id="beforeAfterNext"
+        type="button"
+        aria-label="Ver imagen siguiente"
+      >
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <!-- PUNTOS -->
+      <div
+        class="before-after-slider__dots"
+        id="beforeAfterDots"
+        aria-label="Seleccionar transformación"
+      ></div>
+
+    </div>
+
+  </div>
+</section>
+    <!-- NOSOTROS -->
+    <section class="section about" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__image">
+            <img src="assets/pipilous.png" alt="Presentación de Pipilouscan">
+          </div>
+
+          <div class="about__stat about__stat--one">
+            <strong>100%</strong>
+            <span>Amor y paciencia</span>
+          </div>
+
+          <div class="about__stat about__stat--two">
+            <strong>1 a 1</strong>
+            <span>Atención personalizada</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">Sobre Pipilouscan</span>
+
+          <h2>
+            Más que una peluquería,
+            <em>un espacio de cuidado</em>
+          </h2>
+
+          <p>
+            En Pipilouscan creemos que cada mascota es diferente. Por eso
+            brindamos una atención personalizada, con paciencia, respeto y
+            muchísimo cariño.
+          </p>
+
+          <p>
+            Buscamos que cada visita sea una experiencia tranquila y segura,
+            cuidando tanto la estética como el bienestar de tu mejor amigo.
+          </p>
+
+          <div class="about__values">
+            <article>
+              <i class="fa-solid fa-heart"></i>
+
+              <span>
+                <strong>Amor</strong>
+                Los cuidamos como si fueran nuestros.
+              </span>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-hands-holding-circle"></i>
+
+              <span>
+                <strong>Paciencia</strong>
+                Respetamos los tiempos de cada mascota.
+              </span>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-award"></i>
+
+              <span>
+                <strong>Profesionalismo</strong>
+                Atención responsable y dedicada.
+              </span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+      <div class="container benefits__grid">
+        <article class="reveal">
+          <i class="fa-regular fa-heart"></i>
+
+          <div>
+            <strong>Atención con amor</strong>
+            <p>Tratamos a tu mascota como parte de la familia.</p>
+          </div>
+        </article>
+
+        <article class="reveal">
+          <i class="fa-solid fa-shield-heart"></i>
+
+          <div>
+            <strong>Cuidado personalizado</strong>
+            <p>Respetamos sus tiempos y necesidades.</p>
+          </div>
+        </article>
+
+        <article class="reveal">
+          <i class="fa-regular fa-clock"></i>
+
+          <div>
+            <strong>Turnos por WhatsApp</strong>
+            <p>Reservá fácil, rápido y sin complicaciones.</p>
+          </div>
+        </article>
+
+        <article class="reveal">
+          <i class="fa-solid fa-location-dot"></i>
+
+          <div>
+            <strong>En Pablo Podestá</strong>
+            <p>Atención cercana y de confianza.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- OPINIONES -->
+    <section class="section testimonials" id="opiniones">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Clientes felices</span>
+
+          <h2>
+            Lo que dicen nuestros
+            <em>clientes</em>
+          </h2>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+
+            <p>
+              “Excelente atención, mucho amor y paciencia. Quedó hermoso y feliz.”
+            </p>
+
+            <strong>— Laura y Milo</strong>
+          </article>
+
+          <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+
+            <p>
+              “Mi perrita es muy nerviosa y tuvieron un trato increíble. Muy
+              profesionales y súper recomendados.”
+            </p>
+
+            <strong>— Camila y Sasha</strong>
+          </article>
+
+          <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+
+            <p>
+              “La reserva por WhatsApp fue súper fácil y el servicio de diez.
+              Volveremos siempre.”
+            </p>
+
+            <strong>— Juan y Rocky</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLUB -->
+    <section class="section club">
+      <div class="container club__card reveal">
+        <div class="club__image">
+          <img src="assets/huellitas.png" alt="Perrito del Club de Huellitas">
+        </div>
+
+        <div class="club__content">
+          <span class="eyebrow eyebrow--light">
+            Beneficios para clientes frecuentes
+          </span>
+
+          <h2>Club de Huellitas</h2>
+
+          <p>
+            Cada visita suma una huellita. Completá tu tarjeta y accedé a
+            beneficios especiales.
+          </p>
+
+          <div class="club__stamps">
+            <span class="active"><i class="fa-solid fa-paw"></i></span>
+            <span class="active"><i class="fa-solid fa-paw"></i></span>
+            <span class="active"><i class="fa-solid fa-paw"></i></span>
+            <span><i class="fa-solid fa-paw"></i></span>
+            <span><i class="fa-solid fa-gift"></i></span>
+          </div>
+
+          <a href="#turnos" class="btn btn--light">
+            Quiero formar parte
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TURNOS -->
+    <section class="section booking" id="turnos">
+      <div class="container booking__grid">
+        <div class="booking__content reveal">
+          <span class="eyebrow eyebrow--light">
+            Reservá su próxima visita
+          </span>
+
+          <h2>
+            Un turno para que vuelva
+            <em>más lindo que nunca</em>
+          </h2>
+
+          <p>
+            Completá los datos. Al finalizar se abrirá WhatsApp con la solicitud
+            preparada para enviar.
+          </p>
+
+          <div class="booking__info">
+            <article>
+              <i class="fa-brands fa-whatsapp"></i>
+
+              <span>
+                <strong>WhatsApp</strong>
+                11 6113-7106
+              </span>
+            </article>
+
+            <article>
+              <i class="fa-solid fa-location-dot"></i>
+
+              <span>
+                <strong>Zona</strong>
+                Pablo Podestá
+              </span>
+            </article>
+
+            <article>
+              <i class="fa-regular fa-clock"></i>
+
+              <span>
+                <strong>Atención</strong>
+                Con turno previo
+              </span>
+            </article>
+          </div>
+
+          <div class="booking__notice">
+            <i class="fa-solid fa-circle-info"></i>
+
+            <p>
+              La reserva queda confirmada cuando recibís la respuesta por WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm">
+          <div class="booking-form__heading">
+            <div>
+              <span>Solicitud de turno</span>
+              <h3>Datos de tu mascota</h3>
+            </div>
+
+            <i class="fa-solid fa-paw"></i>
+          </div>
+
+          <div class="form-row">
+            <label for="ownerName">
+              Nombre del responsable *
+
+              <input
+                type="text"
+                id="ownerName"
+                placeholder="Ejemplo: Micaela"
+                required
+              >
+            </label>
+
+            <label for="petName">
+              Nombre de la mascota *
+
+              <input
+                type="text"
+                id="petName"
+                placeholder="Ejemplo: Toby"
+                required
+              >
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">
+              Teléfono *
+
+              <input
+                type="tel"
+                id="phone"
+                placeholder="11 0000-0000"
+                required
+              >
+            </label>
+
+            <label for="petBreed">
+              Raza
+
+              <input
+                type="text"
+                id="petBreed"
+                placeholder="Ejemplo: Caniche"
+              >
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label for="petSize">
+              Tamaño *
+
+              <select id="petSize" required>
+                <option value="">Seleccionar</option>
+                <option value="Pequeño">Pequeño</option>
+                <option value="Mediano">Mediano</option>
+                <option value="Grande">Grande</option>
+              </select>
+            </label>
+
+            <label for="service">
+              Servicio *
+
+              <select id="service" required>
+                <option value="">Seleccionar</option>
+                <option value="Baño">Baño</option>
+                <option value="Baño y corte">Baño y corte</option>
+                <option value="Baño y corte deslanado">
+                  Baño y corte deslanado
+                </option>
+                <option value="Limpieza de oídos">
+                  Limpieza de oídos
+                </option>
+                <option value="Corte higiénico">
+                  Corte higiénico
+                </option>
+                <option value="Consulta por cuidado especial">
+                  Cuidado especial
+                </option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label for="bookingDate">
+              Fecha preferida *
+
+              <input type="date" id="bookingDate" required>
+            </label>
+
+            <label for="bookingTime">
+              Horario preferido *
+
+              <select id="bookingTime" required>
+                <option value="">Primero elegí una fecha</option>
+              </select>
+            </label>
+          </div>
+
+          <label for="notes">
+            Comentarios
+
+            <textarea
+              id="notes"
+              rows="4"
+              placeholder="Contanos si tiene nudos, alergias, si es nervioso o necesita algún cuidado especial."
+            ></textarea>
+          </label>
+
+          <label class="checkbox">
+            <input type="checkbox" id="terms" required>
+
+            <span>
+              Entiendo que el turno se confirma por WhatsApp.
+            </span>
+          </label>
+
+          <button class="btn btn--full" type="submit">
+            <i class="fa-brands fa-whatsapp"></i>
+            Solicitar turno por WhatsApp
+          </button>
+
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS -->
+    <section class="section faq" id="preguntas">
+      <div class="container faq__grid">
+        <div class="faq__content reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+
+          <h2>
+            Todo lo que necesitás saber
+            <em>antes del turno</em>
+          </h2>
+
+          <p>
+            Ante una situación particular, escribinos directamente por WhatsApp.
+          </p>
+
+          <a
+            class="btn btn--outline"
+            href="https://wa.me/5491161137106"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+            Hacer otra consulta
+          </a>
+        </div>
+
+        <div class="faq__list">
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>¿Cuánto demora el servicio?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                El tiempo depende del tamaño, tipo de pelo, estado del manto y
+                servicio elegido. Al recibir la solicitud te indicaremos un
+                tiempo aproximado.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>¿Atienden perros grandes?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Sí. Al solicitar el turno indicá el tamaño, raza y peso aproximado
+                para confirmar disponibilidad.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>¿Qué pasa si mi mascota tiene muchos nudos?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Se evalúa el estado del pelo antes de comenzar. Siempre priorizamos
+                el bienestar de la mascota y te explicamos cuál es la opción más
+                adecuada.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>¿Cómo se confirma el turno?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Luego de completar el formulario se enviará la solicitud por
+                WhatsApp. El turno queda confirmado cuando recibís la respuesta.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">
+              <span>¿Qué sucede si necesito cancelar?</span>
+              <i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Pedimos avisar con la mayor anticipación posible para poder
+                ofrecerle el horario a otra mascota.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Logo Pipilouscan">
+
+        <p>
+          Cuidado y belleza para tu mejor amigo, con amor, paciencia y profesionalismo.
+        </p>
+
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="#" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a
+            href="https://wa.me/5491161137106"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__column">
+        <h3>Secciones</h3>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#turnos">Reservar turno</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </div>
+
+      <div class="footer__column">
+        <h3>Contacto</h3>
+
+        <a href="tel:+541161137106">
+          <i class="fa-solid fa-phone"></i>
+          11 6113-7106
+        </a>
+
+        <span>
+          <i class="fa-solid fa-location-dot"></i>
+          Pablo Podestá
+        </span>
+
+        <span>
+          <i class="fa-solid fa-calendar-check"></i>
+          Atención con turno previo
+        </span>
+
+        <a
+          class="footer__whatsapp"
+          href="https://wa.me/5491161137106"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+          Hablar por WhatsApp
+        </a>
+      </div>
+
+      <div class="footer__column">
+        <h3>Horarios</h3>
+
+        <span>
+          <i class="fa-regular fa-clock"></i>
+          Lunes a viernes<br>
+          9:00 a 18:00 hs
+        </span>
+
+        <span>
+          <i class="fa-regular fa-clock"></i>
+          Sábados<br>
+          9:00 a 14:00 hs
+        </span>
+
+        <span>
+          <i class="fa-regular fa-circle-xmark"></i>
+          Domingos cerrado
+        </span>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>
+        © <span id="currentYear"></span> Pipilouscan. Todos los derechos reservados.
+      </p>
+
+      <p>
+        Diseño y desarrollo web por <strong>WebMic</strong>
+      </p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a
+    class="whatsapp-floating"
+    href="https://wa.me/5491161137106"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Consultar</span>
+  </a>
+
+  <!-- MODAL DE GALERÍA -->
+  <div class="modal" id="galleryModal" aria-hidden="true">
+    <button class="modal__close" id="modalClose" type="button" aria-label="Cerrar">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <img id="modalImage" src="" alt="Trabajo ampliado de Pipilouscan">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
